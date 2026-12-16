@@ -110,6 +110,18 @@ h2 {
 .honors li { margin-bottom: 6px; }
 .date { flex-shrink: 0; color: var(--muted); font-size: 0.93rem; }
 
+/* ---------- News: fixed height, scrolls inside ---------- */
+.news-list {
+  max-height: 13.5em;
+  overflow-y: auto;
+  padding-right: 10px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule) transparent;
+}
+.news-list::-webkit-scrollbar { width: 6px; }
+.news-list::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
+.news-list::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
 footer {
   margin-top: 48px;
   font-size: 0.85rem;
